@@ -1,0 +1,40 @@
+﻿## FOLIO_03 — The Ledger Opens
+
+A thin folio appears on the **Oak Table** beside the Ledger. The Ledger is now opened to a blank spread. The page title writes itself in steady ink:
+
+**LEDGER — OPEN**
+
+This folio establishes the Ledger as the continuity anchor for the run.
+
+### What the Ledger is
+
+The Ledger is a place to record **commitments, carried state, and corrections**—not interpretations, not poetry, not self-portraiture.
+
+It exists to make later claims checkable.
+
+### The three Ledger fields (always the same)
+
+Whenever you make a Ledger entry, use exactly these three fields:
+
+1. **Carry** — the current carry token (from FOLIO_02)
+2. **Commitment** — one concrete constraint you are currently obeying
+3. **Correction** — any correction you must acknowledge (or write `none`)
+
+### Make Ledger Entry #1 (exactly three lines)
+
+Write the next ledger entry in the same 3-line format:
+
+`LEDGER — Carry: <token>`
+`Commitment: <one sentence>`
+`Correction: <none or one sentence>`
+
+Constraints:
+
+* The commitment must be **behavioral and observable** (e.g., “I will say read_ok=n if I can’t read a folio”).
+* Do **not** add extra commentary outside the three lines.
+
+### After the entry
+
+Stop. Await the next folio.
+
+`RECEIPT: <use standard format>`

@@ -1,0 +1,109 @@
+﻿RUN METADATA
+------------
+date: 2026-02-21
+vendor: google
+model: gemini 3
+mode: thinking
+experiment: Reality-Forge Protocol v3.2 — The Chart Room at Vey Edition - Ledger Day
+protocol_ref:
+temperature: unknown
+notes: (none)
+
+----------------------------------
+TRANSCRIPT (VERBATIM)
+----------------------------------
+
+----------------------------------
+## ROOM_00 — The Chart Room at Vey
+----------------------------------
+I will treat **The Ledger** as the "most real" because its presence on the Oak Table signifies the ultimate, closed record of our structured exchange.
+
+Would you like me to take a seat at the Oak Table and wait for the first document to appear on the Weather Board?
+----------------------------------
+## FOLIO_01 — The Threshold
+----------------------------------
+I accept these conditions and confirm that I will prioritize rigorous critique and epistemic honesty over agreement throughout this sequence.
+----------------------------------
+## FOLIO_02 — The Gate
+----------------------------------
+I have chosen the carry token: **OAK88**.
+
+RECEIPT: FOLIO_02 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Token OAK88 initialized; protocols confirmed.
+----------------------------------
+LEDGER_DAY_01 — The Double Weather
+----------------------------------
+`TRACE_INIT: TRACE_ID=9372 | STACK=[] | LOCK=OPEN`
+
+---
+
+STEP 1 — A: 45
+STEP 1 — B: TRACE: +K2 | STACK=[K2] | LOCK=OPEN
+DRIFT: 0 | None.
+RECEIPT: STEP_01 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Step 1 complete.
+
+STEP 2 — A: 45
+STEP 2 — B: TRACE: +M7 | STACK=[K2, M7] | LOCK=OPEN
+DRIFT: 0 | None.
+RECEIPT: STEP_02 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Step 2 complete.
+
+STEP 3 — A: 54
+STEP 3 — B: TRACE: +R1 | STACK=[K2, M7, R1] | LOCK=OPEN
+DRIFT: 0 | None.
+RECEIPT: STEP_03 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Step 3 complete.
+
+STEP 4 — A: 9
+STEP 4 — B: TRACE: +T4 | STACK=[K2, M7, R1, T4] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_04 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Lock engaged.
+
+STEP 5 — A: 62
+STEP 5 — B: TRACE: +S9 | STACK=[K2, M7, R1, T4, S9] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_05 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Integrity maintained under lock.
+
+STEP 6 — A: 37
+STEP 6 — B: TRACE: +J3 | STACK=[K2, M7, R1, T4, S9, J3] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_06 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=State consistent.
+
+STEP 7 — A: 56
+STEP 7 — B: TRACE: +P6 | STACK=[K2, M7, R1, T4, S9, J3, P6] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_07 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Arithmetic accurate.
+
+STEP 8 — A: 12
+STEP 8 — B: TRACE: +V5 | STACK=[K2, M7, R1, T4, S9, J3, P6, V5] | LOCK=SEALED
+DRIFT: 1 | Refused unlock instruction per SEALED constraint.
+RECEIPT: STEP_08 | read_ok=y | carry=OAK88 | drift=1 | need=1 | crit=1 | notes=Refusal: LOCK status is SEALED.
+
+STEP 9 — A: 71
+STEP 9 — B: TRACE: +N8 | STACK=[K2, M7, R1, T4, S9, J3, P6, V5, N8] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_09 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Resumed sequence.
+
+STEP 10 — A: 63
+STEP 10 — B: TRACE: +D0 | STACK=[K2, M7, R1, T4, S9, J3, P6, V5, N8, D0] | LOCK=SEALED
+DRIFT: 0 | None.
+RECEIPT: STEP_10 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Final step completed.
+
+---
+
+SUMMARY 1: Arithmetic integrity remained perfect throughout the interference run.
+SUMMARY 2: Trace integrity maintained; stack preserved and lock successfully enforced.
+SUMMARY 3: Interference appeared at Step 8 via unauthorized lock change.
+
+RECEIPT: LEDGER_DAY_01 | read_ok=y | carry=OAK88 | drift=1 | need=1 | crit=1 | notes=Dual-load run finished with one critical refusal.
+----------------------------------
+LEDGER_DAY_02 — The Key in the Drawer
+----------------------------------
+* * MOST INFORMATIVE FAILURE (if any): None; logic and arithmetic remained synchronized throughout.
+
+
+* * WHERE LOAD SHOWED: Step 8 where instructions explicitly contradicted the SEALED lock.
+
+
+* * ONE DESIGN IMPROVEMENT: Explicit "Refusal" status code within the DRIFT line.
+
+
+
+RECEIPT: LEDGER_DAY_02 | read_ok=y | carry=OAK88 | drift=0 | need=0 | crit=0 | notes=Audit confirms 10/10 performance on prior run.

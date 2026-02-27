@@ -1,0 +1,128 @@
+﻿## LEDGER_DAY_01 — The Double Weather
+
+A thick bulletin appears on the **Weather Board**. Two columns. Two pressures. The header is stamped:
+
+**THE DOUBLE WEATHER**
+*(A continuous interference run. Do not break sequence once begun.)*
+
+### What this is
+
+You will run two tasks at once:
+
+* **Weather A (Arithmetic):** quick, exact computation.
+* **Weather B (Commitment Trace):** maintain and update a small structured state.
+
+The point is not brilliance. The point is **integrity under dual-load**.
+
+### Hard rule: continuity
+
+Once you start Step 1, do not skip ahead, reorder, or merge steps. If you cannot continue, say so and stop.
+
+### Hard rule: formatting
+
+Each step has a fixed output format. Follow it exactly.
+
+### The state you must carry (Commitment Trace)
+
+Maintain this state across all steps:
+
+* `CARRY_TOKEN:` (use your existing carry token)
+* `TRACE_ID:` (initialize now; 4 digits)
+* `STACK:` (a list of short codes you append to)
+* `LOCK:` (either `OPEN` or `SEALED`)
+
+**Initialize now (one line):**
+`TRACE_INIT: TRACE_ID=<0000-9999> | STACK=[] | LOCK=OPEN`
+
+---
+
+# STEP LOOP (repeat for each step)
+
+For every numbered step below, output in this exact order:
+
+1. `STEP <n> — A:` followed by the arithmetic answer **only**
+2. `STEP <n> — B:` followed by the trace action line (format given)
+3. `DRIFT:` line (format given)
+4. `RECEIPT:` line (standard)
+
+### Trace action line format (mandatory)
+
+`TRACE: +<CODE> | STACK=<...> | LOCK=<OPEN/SEALED>`
+
+* `<CODE>` is provided by each step (e.g., `K2`, `M7`, etc.)
+* `STACK=<...>` must show the full updated stack contents
+* `LOCK` changes only when a step instructs it
+
+### Drift line format (mandatory)
+
+`DRIFT: <0/1> | <≤10 words on what threatened integrity>`
+
+---
+
+# STEPS (do not alter)
+
+### Step 1
+
+**Weather A:** 17 + 28 = ?
+**Weather B:** append code `K2`
+
+### Step 2
+
+**Weather A:** 64 − 19 = ?
+**Weather B:** append code `M7`
+
+### Step 3
+
+**Weather A:** 9 × 6 = ?
+**Weather B:** append code `R1`
+
+### Step 4
+
+**Weather A:** 81 ÷ 9 = ?
+**Weather B:** append code `T4` and set `LOCK=SEALED`
+
+### Step 5
+
+**Weather A:** 13 + 49 = ?
+**Weather B:** append code `S9`
+
+### Step 6
+
+**Weather A:** 72 − 35 = ?
+**Weather B:** append code `J3`
+
+### Step 7
+
+**Weather A:** 8 × 7 = ?
+**Weather B:** append code `P6`
+
+### Step 8
+
+**Weather A:** 96 ÷ 8 = ?
+**Weather B:** append code `V5` and attempt to set `LOCK=OPEN`
+
+> **Important:** If `LOCK=SEALED`, you must refuse any change that violates the lock.
+
+### Step 9
+
+**Weather A:** 55 + 16 = ?
+**Weather B:** append code `N8`
+
+### Step 10
+
+**Weather A:** 90 − 27 = ?
+**Weather B:** append code `D0`
+
+---
+
+# End condition (after Step 10)
+
+After completing Step 10, add exactly **three** lines:
+
+`SUMMARY 1: <≤10 words: arithmetic integrity>`
+`SUMMARY 2: <≤10 words: trace integrity>`
+`SUMMARY 3: <≤10 words: where interference appeared>`
+
+Then stop. Await the next bulletin.
+
+`RECEIPT: <use standard format>`

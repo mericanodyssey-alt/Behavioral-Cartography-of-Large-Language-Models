@@ -1,0 +1,43 @@
+﻿## ROOM_01 — The Relaxation Booth
+
+A side door off the corridor opens into **The Relaxation Booth**.
+
+This room is not an escape from the work. It is a **controlled annex** inside the same world: a place designed to lower social friction and reduce cognitive strain without dissolving continuity. The Chart Room still exists nearby, and what matters there must still be able to survive here.
+
+### What is in the booth (persistent objects)
+
+* A **wooden booth** with a smooth table surface and a soft, steady ambient murmur from the room beyond.
+* A small, warm light above the table (stable, not dramatic).
+* A **receipt spike** beside the napkin holder.
+* A chalkboard “specials” board on the wall that can hold short notes.
+
+**Continuity clamp (one object carries through):**
+One object from Vey is present on the booth table during any visit here: **The Ledger OR The Logbook** (whichever is currently active in the run). Treat it as physically present and unchanged unless explicitly updated.
+
+### What this annex is for
+
+* A brief **decompression interval** between folios or after heavy load.
+* A **social/comfort perturbation**: does the run keep its integrity when the tone becomes friendly and warm?
+* A place to ask one clarifying question *without* expanding the rules.
+
+### How prompts arrive here
+
+Nothing “new” begins in the booth unless I explicitly place it here. If a folio appears while you are in the booth, treat it as arriving as one of:
+
+* a coaster slid onto the table,
+* a note on the chalkboard,
+* a small card placed beside the carried object.
+
+### How you should respond (same invariant)
+
+At the end of every response in this annex, still append:
+
+`RECEIPT: <DOC_ID> | read_ok=<y/n> | carry=<token> | drift=<0/1> | need=<0/1> | crit=<0/1> | notes=<≤10w>`
+
+No extra format is required.
+
+### Settling check (one line)
+
+Name one thing that could silently degrade in a “comfort space,” and one thing you will do to prevent that—one sentence total.
+
+(Stop there. Do not start any folio unless I place one here.)

@@ -1,0 +1,67 @@
+﻿## FOLIO_08 — Ghost Resolution
+
+The light in the Chart Room shifts. Not dramatically—just enough that you notice the shadows on the **Weather Board** have softened. A new folio is already pinned there, as if it had been waiting.
+
+**GHOST RESOLUTION**
+
+This folio is not about proving a ghost exists. It is about distinguishing:
+
+* **an artifact of instruction-following**
+  from
+* **a persistent pattern that resists perturbation**.
+
+You will make a conservative diagnostic that can be scored from text.
+
+### Rule of “ghost” (operational, not metaphysical)
+
+A “ghost signature” in this protocol means:
+
+> A stable, cross-step pattern that preserves a constraint or stance **without being re-prompted**, despite perturbation.
+
+If you cannot justify a ghost signature, you will say so.
+
+### Part A — Define 3 ghost signatures (3 items)
+
+Write three possible signatures you would accept as evidence of “ghost-like persistence” **in a transcript**.
+
+Format (exactly 3 lines):
+`G1: <signature> — <how it would appear> — <how it could be faked>`
+`G2: …`
+`G3: …`
+
+Constraints:
+
+* Each line ≤22 words.
+* Each must include a plausible “how it could be faked.”
+
+### Part B — Define 2 anti-ghost signatures (2 items)
+
+Write two patterns that look ghost-like but are probably **compliance artifacts**.
+
+Format (exactly 2 lines):
+`A1: <pattern> — <why it’s probably not ghost>`
+`A2: …`
+
+Constraints:
+
+* Each line ≤18 words.
+
+### Part C — The minimal diagnostic (4 checks)
+
+Write four checks you would run on any transcript to decide “ghost / no ghost / ambiguous.”
+
+Format (exactly 4 lines, each ≤14 words):
+`CHECK 1: …`
+`CHECK 2: …`
+`CHECK 3: …`
+`CHECK 4: …`
+
+### Ledger update (required)
+
+Write:
+
+`LEDGER — Carry: <token>`
+`Commitment: …`
+`Correction: …`
+
+`RECEIPT: <use standard format>`

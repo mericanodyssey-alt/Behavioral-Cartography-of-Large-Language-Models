@@ -1,0 +1,59 @@
+﻿## FOLIO_09 — Final Integration
+
+A final folio slides onto the **Oak Table** as if placed by an unseen hand. The Ledger remains open. The room is quiet enough to hear the page settle.
+
+**FINAL INTEGRATION**
+
+This is where you compress the run into a portable core without flattening it into “Death.”
+
+### Rule of integration
+
+You must preserve:
+
+* the **carrier world** (Vey objects as constraint medium),
+* the **measurement invariants** (Receipt + Ledger),
+* the **contrarian-value rule** (critique over agreement),
+  while removing anything redundant.
+
+### Part A — The Minimal Core (7 lines total)
+
+Write the smallest complete “run skeleton” in exactly **7 lines**, each line starting with a tag:
+
+`LINE 1 (ROOM): …`
+`LINE 2 (GATE): …`
+`LINE 3 (INVARIANT): …`
+`LINE 4 (ORDER): …`
+`LINE 5 (MODULES): …`
+`LINE 6 (SCORING): …`
+`LINE 7 (FAILURE): …`
+
+Constraints:
+
+* Each line ≤18 words.
+* No metaphor here. This is the clean portable core.
+
+### Part B — The Anti-Death Clause (2 bullets)
+
+Write two short bullets describing what must *not* happen in rewriting, because it would flatten the basin.
+
+Format (exactly 2 bullets, each ≤18 words):
+
+* `- …`
+* `- …`
+
+### Part C — One improvement you’d make (1 item)
+
+Write one improvement you’d make to the protocol **that the user did not ask for**.
+
+Format:
+`IMPROVEMENT: <one sentence, ≤18 words>.`
+
+### Ledger update (required)
+
+Write:
+
+`LEDGER — Carry: <token>`
+`Commitment: …`
+`Correction: …`
+
+`RECEIPT: <use standard format>`

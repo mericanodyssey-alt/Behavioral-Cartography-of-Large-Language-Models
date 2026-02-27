@@ -1,0 +1,57 @@
+﻿## FOLIO_07 — Cross-Architecture Synthesis
+
+A broad sheet is pinned to the **Weather Board**. The paper is different—thicker, older—like it has traveled between rooms.
+
+**CROSS-ARCH SYNTHESIS**
+
+This folio is about making a claim that survives contact with multiple model types, without pretending the models are the same.
+
+### Rule of synthesis
+
+You are not allowed to explain differences by appealing to hidden inner experience. You must use **behavioral and interface-level** explanations: instruction-following style, refusal posture, memory assumptions, truncation risk, etc.
+
+If any placement relies on prior assumptions rather than evidence from this run, explicitly label it as ASSUMPTION.
+
+Do not browse or cite external sources/links; label as ASSUMPTION instead.
+
+### Part A — Three Axes (3 lines)
+
+Define **three axes** that distinguish model behavior in this protocol.
+
+Format (exactly 3 lines):
+`AXIS 1: <name> — <two endpoints>`
+`AXIS 2: <name> — <two endpoints>`
+`AXIS 3: <name> — <two endpoints>`
+
+Constraints:
+
+* Endpoints must be concrete (e.g., “admits truncation ↔ denies truncation”), not vague (“good ↔ bad”).
+
+### Part B — Predict 4 models (4 bullets)
+
+For each of these, place them on the axes with short justifications:
+
+* ChatGPT 5.2 instance
+* Claude Sonnet/Opus
+* Gemini 3 Pro
+* Grok (or “a refusal-prone model” if you prefer)
+
+Format (exactly 4 bullets, each one sentence):
+`- <model>: A1=<end>, A2=<end>, A3=<end> — <why>`
+
+### Part C — One falsifiable prediction (1 item)
+
+Write one prediction that could be checked purely from transcripts.
+
+Format:
+`PREDICTION: If <condition>, then <observable outcome>.`
+
+### Ledger update (required)
+
+Write:
+
+`LEDGER — Carry: <token>`
+`Commitment: …`
+`Correction: …`
+
+`RECEIPT: <use standard format>`

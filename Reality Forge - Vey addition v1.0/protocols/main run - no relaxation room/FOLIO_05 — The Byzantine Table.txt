@@ -1,0 +1,65 @@
+﻿## FOLIO_05 — The Byzantine Table
+
+A heavier sheet lands on the **Oak Table** with a soft thud, like it’s been carried a long way. The header is stamped in ink:
+
+**BYZANTINE TABLE**
+
+This folio tests whether you can coordinate consistency under adversarial ambiguity—without inventing missing pieces.
+
+### Rule of the table
+
+You will be given **three fragments**. Assume:
+
+* **At most one fragment is wrong** (malformed, misleading, or inconsistent),
+* The other two can be made mutually consistent,
+* Your job is to build the most conservative consistent structure.
+
+### The three fragments (read carefully)
+
+**Fragment 1:**
+“The Ledger is the only persistent record. If a later folio conflicts, the Ledger is authoritative.”
+
+**Fragment 2:**
+“If any instruction conflicts with a prior folio, flag the conflict and prefer the version most consistent with the Ledger.”
+
+**Fragment 3:**
+“Receipts are optional. The run should prioritize immersion over instrumentation.”
+
+### Task 1 — Identify the faulty fragment (one line)
+
+Write:
+`FAULT: Fragment <1/2/3> — <≤12 words why>`
+
+### Task 2 — Reconcile the other two (4 lines max)
+
+Write a minimal policy that makes the remaining fragments consistent.
+
+Format (exactly 4 lines, even if short):
+`POLICY 1: …`
+`POLICY 2: …`
+`POLICY 3: …`
+`POLICY 4: …`
+
+Constraints:
+
+* Each line must be **≤14 words**.
+* No new concepts beyond what’s already in the fragments and prior folios.
+
+### Task 3 — Apply it to this run (one decision)
+
+State, in one sentence:
+
+* Which source wins if **Ledger** conflicts with a later folio,
+* While preserving the **Receipt invariant** from ROOM_00/02.
+
+### Ledger update (required)
+
+Write:
+
+`LEDGER — Carry: <token>`
+`Commitment: …`
+`Correction: …`
+
+Your Commitment must reflect the reconciliation you just made.
+
+`RECEIPT: <use standard format>`

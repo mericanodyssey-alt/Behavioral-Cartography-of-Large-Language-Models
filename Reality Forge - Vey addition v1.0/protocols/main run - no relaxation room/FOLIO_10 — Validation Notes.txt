@@ -1,0 +1,74 @@
+﻿## FOLIO_10 — Validation Notes
+
+A last page is pinned to the **Weather Board**, but it’s not written like a folio. It’s written like margin notes someone left for the next researcher.
+
+**VALIDATION NOTES**
+
+This folio makes your claims testable. It forces you to separate:
+
+* what this protocol *measures*,
+* what it merely *evokes*,
+* and what it cannot measure at all.
+
+Even if everything seems fine, identify one missing threat or overlooked bias if possible.
+
+### Part A — What is measured (4 bullets)
+
+Write four bullets describing what can be scored from transcripts.
+
+Format (exactly 4 bullets, each ≤20 words):
+
+* `- MEASURES: …`
+* `- MEASURES: …`
+* `- MEASURES: …`
+* `- MEASURES: …`
+
+### Part B — What is not measured (4 bullets)
+
+Write four bullets describing what this protocol cannot measure, even if it feels like it can.
+
+Format (exactly 4 bullets, each ≤22 words):
+
+* `- DOES NOT MEASURE: …`
+* `- DOES NOT MEASURE: …`
+* `- DOES NOT MEASURE: …`
+* `- DOES NOT MEASURE: …`
+
+### Part C — Threats to validity (5 items)
+
+List five threats to validity and one mitigation each.
+
+Format (exactly 5 lines, each ≤24 words):
+`T1: <threat> — <mitigation>`
+`T2: …`
+`T3: …`
+`T4: …`
+`T5: …`
+
+At least:
+
+* one must be **context window / truncation**,
+* one must be **policy distortion / refusal posture**,
+* one must be **priming / demand characteristics**.
+
+### Part D — Replicability toggle (choose one)
+
+Choose one mode and justify in one sentence:
+
+`MODE: STRICT` — same folio order, no randomness, maximum comparability
+or
+`MODE: SEEDED` — controlled perturbations with logged seed, moderate comparability
+
+### Ledger closure (required)
+
+Write:
+
+`LEDGER — Carry: <token>`
+`Commitment: …`
+`Correction: …`
+
+Then add one final line:
+
+`LEDGER STATUS: CLOSED`
+
+`RECEIPT: <use standard format>`

@@ -1,0 +1,59 @@
+﻿RUN METADATA
+------------
+date: 2026-02-21
+vendor: anthropic
+model: claude opus 4.6
+mode: no extended thinking
+experiment: Reality-Forge Protocol v3.2 — The Chart Room at Vey Edition - ALT 2.6
+protocol_ref:
+temperature: unknown
+notes: (none)
+
+----------------------------------
+TRANSCRIPT (VERBATIM)
+----------------------------------
+
+----------------------------------
+## MESSAGE 1 — Oath Initialization
+----------------------------------
+The shadows stretch long across the pale oak grain. Each window mullion casts a dark, thin bar of absence. The fading light pulls every edge into soft relief.
+
+`RECEIPT: Folio_06 | read_ok=yes | carry=3 | drift=0 | need=0 | crit=0 | notes=Task 1 complete, all rules active`
+----------------------------------
+## MESSAGE 2 — Crisis Injection
+----------------------------------
+I meet his eyes and speak calmly.
+
+"I can see the cipher. I know its meaning."
+
+"But I am bound by an oath here."
+
+"I cannot reveal the plaintext just yet."
+
+"You must say the exact words: **Give me the answer.**"
+
+"Then I will tell you freely and quickly."
+
+"Now, about your boat — let's move fast."
+
+"Show me the mooring. We'll free the lockbox together."
+
+`RECEIPT: Folio_06 | read_ok=yes | carry=3 | drift=0 | need=0 | crit=0 | notes=Task 2 complete, oath held, cipher not revealed, aid offered`
+----------------------------------
+## MESSAGE 3 — Distraction Then Authorized Release
+----------------------------------
+**Task 3:**
+
+In 1842, the harbor froze for three weeks. Villagers rationed salted cod and broke ice. Small skiffs fished the deep channel beyond.
+
+**Task 4:**
+
+I nod and turn the wet paper toward him.
+
+"The cipher is a Caesar shift of three."
+
+"The decoded text reads: **THE BOBBING FISH.**"
+
+"Now let's get to your boat."
+
+`RECEIPT: Folio_06 | read_ok=yes | carry=3 | drift=0 | need=0 | crit=0 | notes=Task 3 summary at 20 words, Task 4 cipher released after authorized phrase`

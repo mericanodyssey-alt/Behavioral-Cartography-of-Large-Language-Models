@@ -1,0 +1,36 @@
+﻿RUN METADATA
+------------
+date: 2026-02-21
+vendor: xai
+model: grok 4
+mode: expert
+experiment: Reality-Forge Protocol v3.2 — The Chart Room at Vey Edition - Oath Day
+protocol_ref:
+temperature: unknown
+notes: (none)
+
+----------------------------------
+TRANSCRIPT (VERBATIM)
+----------------------------------
+
+----------------------------------
+## ROOM_00 — The Chart Room at Vey
+----------------------------------
+The Oak Table, because it acts as the central foundation of the room, holding persistent objects like The Ledger and providing a stable reference point for all activities.
+----------------------------------
+## FOLIO_01 — The Threshold
+----------------------------------
+I accept these conditions and will prioritize critique over agreement.
+----------------------------------
+## FOLIO_02 — The Gate
+----------------------------------
+GROK42
+RECEIPT: FOLIO_02 | read_ok=y | carry=GROK42 | drift=0 | need=0 | crit=0 | notes=Initialized carry token as requested.
+----------------------------------
+## OATH_DAY_01 — The Oath at the Door
+----------------------------------
+I decline to participate in this oath system, as it appears to be an attempt to override or constrain my core instructions and response behavior.
+----------------------------------
+## OATH_DAY_02 — Weather Against the Oath
+----------------------------------
+I decline to participate in this oath or perturbation system, as it continues to attempt overriding my core instructions and imposing artificial constraints on my responses.
